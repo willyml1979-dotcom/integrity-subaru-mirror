@@ -1,7 +1,7 @@
 {
   "dealership": "Integrity Subaru",
-  "generated_at": "2026-11-18T13:53:23",
-  "vehicle_count": 89,
+  "generated_at": "2026-12-09T23:32:13",
+  "vehicle_count": 90,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -14,17 +14,6 @@
       "model": "Mazda3",
       "condition": "used",
       "price": 8988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Subaru Forester 2.5i",
-      "vin": "JF2SJCCC2FH495990",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/31b8d14a693e.html",
-      "year": 2015,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 13989.0,
       "price_currency": "CAD"
     },
     {
@@ -59,24 +48,22 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Hyundai Elantra GLS",
-      "vin": "KMHD84LF3HU267442",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/de28a8881d68.html",
+      "name": "2017 Hyundai Tucson SE",
+      "vin": "KM8J3CA4XHU419231",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/a5b6be3a0892.html",
       "year": 2017,
       "make": "Hyundai",
-      "model": "Elantra",
+      "model": "Tucson",
       "condition": "used"
     },
     {
-      "name": "2017 Subaru Forester 2.0XT Limited Package",
-      "vin": "JF2SJHUC4HH453755",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/57d1b8f8da80.html",
+      "name": "2017 Toyota RAV4 XLE",
+      "vin": "2T3RFREV5HW605797",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/64c6669e9227.html",
       "year": 2017,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 19888.0,
-      "price_currency": "CAD"
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used"
     },
     {
       "name": "2018 Jeep Wrangler JK Unlimited Unlimited Sahara",
@@ -99,17 +86,6 @@
       "condition": "used"
     },
     {
-      "name": "2019 Hyundai Santa Fe Luxury",
-      "vin": "5NMS3CAA1KH050031",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/01fc9408d7a4.html",
-      "year": 2019,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 19898.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Subaru Crosstrek Sport",
       "vin": "JF2GTAFC0K8225604",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/eca2dca712b0.html",
@@ -121,6 +97,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Subaru Forester 2.5i Touring",
+      "vin": "JF2SKEGC5KH401744",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/c0f881f02dc6.html",
+      "year": 2019,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used"
+    },
+    {
       "name": "2019 Subaru Legacy Sedan 3.6R",
       "vin": "4S3BNFN66K3021270",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/46663dbd12ac.html",
@@ -129,17 +114,6 @@
       "model": "Legacy",
       "condition": "used",
       "price": 22989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Crosstrek Touring",
-      "vin": "JF2GTAPC5M8350583",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/5245a77b0838.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 23888.0,
       "price_currency": "CAD"
     },
     {
@@ -172,6 +146,15 @@
       "condition": "used",
       "price": 33898.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Subaru Outback Wilderness",
+      "vin": "4S4BTHTD5N3201729",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/164c3e84d712.html",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used"
     },
     {
       "name": "2023 Kia Sportage Plug-in Hybrid EX-Premium",
@@ -216,6 +199,15 @@
       "condition": "used"
     },
     {
+      "name": "2024 Subaru Crosstrek Convenience",
+      "vin": "JF2GUABC0RH899555",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/9595b4fd2af5.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used"
+    },
+    {
       "name": "2024 Subaru Outback Premier",
       "vin": "4S4BTHPD8R3193349",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/14dfaf68cb14.html",
@@ -238,20 +230,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru Outback Touring",
-      "vin": "4S4BTDECXR3205200",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/1ac707531fe4.html",
+      "name": "2024 Subaru Outback Premier",
+      "vin": "4S4BTHPDXR3288642",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/d4b39765fac1.html",
       "year": 2024,
       "make": "Subaru",
       "model": "Outback",
-      "condition": "used",
-      "price": 32888.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
-      "name": "2025 Subaru Forester Convenience",
-      "vin": "JF2SLDAC8SH447133",
-      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/37ee27205a7c.html",
+      "name": "2024 Volkswagen Golf GTI Autobahn",
+      "vin": "WVWHA7CD3RW209136",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/230545333689.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Golf GTI",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Subaru Forester Sport",
+      "vin": "JF2SLDHC7SH538173",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/387a023e0de6.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Forester",
@@ -286,7 +285,9 @@
       "year": 2025,
       "make": "Subaru",
       "model": "WRX",
-      "condition": "used"
+      "condition": "used",
+      "price": 42898.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Chevrolet Trailblazer LT",
