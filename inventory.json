@@ -1,7 +1,7 @@
 {
   "dealership": "Integrity Subaru",
-  "generated_at": "2026-12-10T23:17:05",
-  "vehicle_count": 83,
+  "generated_at": "2026-12-10T23:24:58",
+  "vehicle_count": 91,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -332,6 +332,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Subaru Crosstrek Hybrid ONYX",
+      "vin": "JF2GUSGD0V8217596",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/d16e64789270.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 40021.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Subaru Crosstrek ONYX",
       "vin": "JF2GUHFC3T8289630",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/3cc016d14548.html",
@@ -493,7 +504,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 43027.0,
+      "price": 42277.0,
       "price_currency": "CAD"
     },
     {
@@ -504,7 +515,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 47027.0,
+      "price": 46277.0,
       "price_currency": "CAD"
     },
     {
@@ -515,7 +526,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -526,7 +537,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 44527.0,
+      "price": 43777.0,
       "price_currency": "CAD"
     },
     {
@@ -537,7 +548,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 47027.0,
+      "price": 46277.0,
       "price_currency": "CAD"
     },
     {
@@ -559,7 +570,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 44527.0,
+      "price": 43777.0,
       "price_currency": "CAD"
     },
     {
@@ -581,7 +592,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 44527.0,
+      "price": 43777.0,
       "price_currency": "CAD"
     },
     {
@@ -681,6 +692,39 @@
       "model": "Forester",
       "condition": "new",
       "price": 44527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester PREMIER",
+      "vin": "JF2SLDTC4TH484369",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/8a718fdbd3ad.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 48527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester SPORT",
+      "vin": "JF2SLDHC3TH483609",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/947c77b4b5be.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 44527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester LIMITED",
+      "vin": "JF2SLDRCXTH483623",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/1050920a620b.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 46527.0,
       "price_currency": "CAD"
     },
     {
@@ -827,6 +871,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Subaru Crosstrek Hybrid HYBRID LIMITED",
+      "vin": "JF2GUSND3V8201217",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/6837022dd38d.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43821.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Subaru Crosstrek CONVENIENCE",
       "vin": "JF2GUHBC6V8214221",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/be8fa1428b3e.html",
@@ -860,6 +915,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Subaru Crosstrek ONYX",
+      "vin": "JF2GUHFC9V8210240",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/acfeef01b8eb.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38727.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek TOURING",
+      "vin": "JF2GUHDC7V8201443",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/3370ab87a546.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36927.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Subaru Outback PREMIER XT",
       "vin": "JF2BURJD2VY462346",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/e06a1a5322b3.html",
@@ -885,6 +962,17 @@
       "name": "2027 Subaru Uncharted SPORT",
       "vin": "JTMAAAAE3VJ031083",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/de36350e6006.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted SPORT",
+      "condition": "new",
+      "price": 51121.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted SPORT",
+      "vin": "JTMAAAAEXVJ036698",
+      "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/new/40960a76cdf5.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Uncharted SPORT",
