@@ -1,6 +1,6 @@
 {
   "dealership": "Integrity Subaru",
-  "generated_at": "2026-12-09T23:47:36",
+  "generated_at": "2026-12-10T23:17:05",
   "vehicle_count": 83,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -301,7 +301,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru WRX Limited Edition",
+      "name": "2026 Subaru WRX tS",
       "vin": "JF1VBAZ63T9803145",
       "url": "https://willyml1979-dotcom.github.io/integrity-subaru-mirror/used/0214835ef9de.html",
       "year": 2026,
